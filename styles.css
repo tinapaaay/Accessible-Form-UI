@@ -163,6 +163,23 @@ button:focus-visible {
   background-color: #38511b;
 }
 
+.form-status {
+  min-height: 1.25rem;
+  margin-top: 0.75rem;
+  color: var(--green);
+  font-weight: bold;
+}
+
+.progress-bar span {
+  transition: width 0.2s ease;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .progress-bar span {
+    transition: none;
+  }
+}
+
 .requirements {
   margin-top: 2rem;
   padding: 1.25rem;

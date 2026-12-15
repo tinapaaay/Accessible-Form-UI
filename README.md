@@ -1,6 +1,6 @@
 # Accessible Form UI
 
-A static and accessible sign-up form built with HTML and CSS.
+An accessible sign-up form built with HTML, CSS and a little JavaScript.
 
 This project includes fields for a full name, email address, password, and confirm password. It also includes a password-requirements checklist, a completeness progress bar that starts at 0%, and accessible form features.
 
@@ -19,6 +19,7 @@ This project includes fields for a full name, email address, password, and confi
 
 - HTML5
 - CSS3
+- JavaScript (no libraries)
 
 ## Accessibility Practices
 
@@ -32,7 +33,7 @@ This project includes fields for a full name, email address, password, and confi
 
 ## Note
 
-This is currently a static UI. The password visibility buttons, validation messages, checklist, and progress bar can be made functional later with JavaScript.
+The form checks what you type as you go: the password checklist ticks off each rule, the progress bar fills as fields become valid, the Show buttons reveal each password, and clear error messages appear next to any field that needs a fix. Nothing is sent anywhere and no account is created.
 
 ## Project Reference
 
