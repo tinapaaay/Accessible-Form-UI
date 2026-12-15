@@ -6,23 +6,24 @@ From the repository root, run `python3 -m http.server 5500`, then open [localhos
 
 ## Implementation and boundaries
 
-HTML/CSS sign-up form study. Browser-required fields work, but password toggles, custom error messages, matching checks, and the completeness indicator have no JavaScript behavior. No accounts are created. The form has no submission service; use dummy values only.
+HTML/CSS sign-up form study with a small script. `script.js` drives the password toggles, custom error messages, password checklist and completeness indicator. No accounts are created. The form has no submission service; use dummy values only.
 
 ## Make changes
 
-Edit labels, helper text, and requirements in `index.html`; edit spacing, colors, and focus states in `styles.css`.
+Edit labels, helper text, and requirements in `index.html`; edit spacing, colors, and focus states in `styles.css`; edit the checks and messages in `script.js`.
 
 ## Source map
 
 - [`index.html`](../index.html)
 - [`styles.css`](../styles.css)
+- [`script.js`](../script.js)
 
 ## Verification
 
 No automated test command is provided by this repository. The following manual checks are a checklist, not a claim that browser QA has been completed.
 
 1. Tab through every input and button; confirm each input has a visible label and focus indicator.
-2. Submit empty fields and an invalid email to inspect native browser validation. The progress display remains at 0%; Show buttons do not reveal passwords.
+2. Submit empty fields and an invalid email and check the error messages. Type a password and confirm that the checklist and progress bar update and that Show reveals it.
 3. Inspect the browser console and Network panel for missing assets or script errors; check keyboard access, phone width, and 200% zoom.
 
 ## Deployment

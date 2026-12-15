@@ -7,10 +7,11 @@
   <title>Accessible Form UI</title>
   <meta
     name="description"
-    content="An accessible static form user interface built with HTML and CSS."
+    content="An accessible sign-up form user interface built with HTML, CSS and a little JavaScript."
   >
 
   <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
 </head>
 
 <body>
@@ -94,7 +95,7 @@
           </div>
 
           <p class="helper-text" id="password-help">
-            Use at least 8 characters.
+            Use at least 8 characters, with one uppercase letter and one number.
           </p>
           <p class="error-message" id="password-error" aria-live="polite"></p>
         </div>
@@ -131,16 +132,17 @@
         </div>
 
         <button type="submit" class="submit-button">Create account</button>
+        <p class="form-status" role="status" aria-live="polite"></p>
       </form>
 
       <aside class="requirements" aria-labelledby="requirements-title">
         <h2 id="requirements-title">Password requirements</h2>
 
         <ul>
-          <li class="complete">At least 8 characters</li>
-          <li class="complete">One uppercase letter</li>
-          <li class="complete">One number</li>
-          <li>Passwords match</li>
+          <li id="rule-length">At least 8 characters</li>
+          <li id="rule-upper">One uppercase letter</li>
+          <li id="rule-number">One number</li>
+          <li id="rule-match">Passwords match</li>
         </ul>
       </aside>
     </section>
